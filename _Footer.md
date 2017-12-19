@@ -1,1 +1,1 @@
-In the process of writing.
+© 2017, GambitER
