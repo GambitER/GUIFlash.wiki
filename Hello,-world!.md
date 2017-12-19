@@ -6,10 +6,10 @@
 
 `from gambiter.flash import COMPONENT_TYPE`
 
-`props = {'x': 100, 'y': 100, 'text': 'Hello, world!', 'tooltip': 'Hello, world!'}`
+`props = {'x': 100, 'y': 100, 'drag': True, 'border': True}`
 
 `g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.LABEL, props)`
 
-`g_guiFlash.updateComponent('labelAlias', {'drag': True, 'border': True})`
+`g_guiFlash.updateComponent('labelAlias', {'text': 'Hello, world!', 'tooltip': 'Hello, world!'})`
 
 ***
