@@ -13,4 +13,4 @@
 `g_guiFlash.updateComponent('labelAlias', {'drag': True, 'border': True})`
 
 ***
-Скомпилируйте данный код и поместите полученный скрипт _mod_example.pyс_ в папку '_ ..\World_of_Tanks\res_mods\0.x.x\scripts\client\gui\mods\ _', где _0.x.x_ - версия клиента.
+Скомпилируйте данный код и поместите полученный скрипт _mod_example.pyс_ в папку '_..\World_of_Tanks\res___mods\0.x.x\scripts\client\gui\mods\_', где _0.x.x_ - версия клиента.
