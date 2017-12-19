@@ -1,4 +1,4 @@
-Пример Python кода для отображения текста '**Hello, world!**':
+### Пример Python кода для отображения текста '**Hello, world!**':
 ***
 `from gambiter import g_guiFlash`
 
