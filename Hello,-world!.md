@@ -1,4 +1,4 @@
-Пример Python скрипта (_mod_example.py_) для вывода текста '**Hello, world!**':
+Пример Python кода для вывода текста '**Hello, world!**':
 
 ***
 
@@ -13,4 +13,3 @@
 `g_guiFlash.updateComponent('labelAlias', {'drag': True, 'border': True})`
 
 ***
-Скомпилируйте данный код и поместите полученный скрипт _mod_example.pyс_ в папку '..\World_of_Tanks\res_mods\0.x.x\scripts\client\gui\mods\', где _0.x.x_ - версия клиента.
