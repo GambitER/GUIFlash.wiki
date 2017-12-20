@@ -59,4 +59,4 @@ _Компонент Label позволяет создать текстовое �
 * multiline
 * selectable
 * condenseWhite
-* shadow
+* shadow - {"distance": 4, "angle": 45, "color": 0, "alpha": 1, "blurX": 4, "blurY": 4, "strength": 1, "quality": 1}
