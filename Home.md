@@ -14,7 +14,7 @@ _Позволяет динамически создавать компонент
 
 После чего можно передавать команды на создание необходимых компонентов и динамического изменения их свойств (положения, размера и т. п.).
 
-Пример "**Hello, world!**" по ссылке ниже:
+Например:
 
-    [Hello, world!](https://github.com/GambitER/GUIFlash/wiki/Hello,-world!)
+> [**Hello, world!**](https://github.com/GambitER/GUIFlash/wiki/Hello,-world!)
 
