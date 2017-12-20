@@ -16,7 +16,8 @@
 
     Указывает высоту объекта в пикселях.
 
-**[rotation](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#rotation)** : _Number_ - Указывает поворот объекта относительно его исходной ориентации (в градусах).
+**[rotation](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#rotation)** : _Number_
+    Указывает поворот объекта относительно его исходной ориентации (в градусах).
 
 **[scaleX](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#scaleX)** : _Number_ - Указывает горизонтальное масштабирование объекта (в процентах).
 
