@@ -50,10 +50,10 @@
 
 **[x](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#x)** : _Number_
 
-    Указывает координату x объекта, связанную с локальными координатами родительского контейнера.
+    Указывает координату X объекта, связанную с локальными координатами родительского контейнера.
 
 ***
 
 **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_
 
-    Указывает координату y объекта, связанную с локальными координатами родительского контейнера.
+    Указывает координату Y объекта, связанную с локальными координатами родительского контейнера.
