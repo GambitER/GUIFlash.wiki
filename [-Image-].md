@@ -21,7 +21,7 @@ _Компонент Image позволяет импортировать для �
 #### Свойства, доступные для управления компонентом:
 
 ***
-* **[alpha](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#alpha)** : _Number_ = **1**
+>  **[alpha](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#alpha)** : _Number_ = **1**
 
       Указывает значение альфа-прозрачности объекта. Допустимые значения находятся в диапазоне 0 (полностью прозрачный) — 1 (полностью непрозрачный).
 
