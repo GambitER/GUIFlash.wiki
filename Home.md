@@ -6,20 +6,38 @@
 
 ***
 
-* **[alpha](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#alpha)** : _Number_ - Указывает значение альфа-прозрачности объекта.
+* **[alpha](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#alpha)** : _Number_
 
-* **[height](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#height)** : _Number_ - Указывает высоту объекта в пикселях.
+      Указывает значение альфа-прозрачности объекта.
 
-* **[rotation](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#rotation)** : _Number_ - Указывает поворот объекта (в градусах).
+* **[height](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#height)** : _Number_
+   
+      Указывает высоту объекта в пикселях.
 
-* **[scaleX](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#scaleX)** : _Number_ - Указывает горизонтальное масштабирование объекта (в процентах).
+* **[rotation](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#rotation)** : _Number_
 
-* **[scaleY](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#scaleY)** : _Number_ - Указывает вертикальное масштабирование объекта (в процентах).
+      Указывает поворот объекта (в градусах).
 
-* **[visible](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#visible)** : _Boolean_ - Определяет видимость экранного объекта.
+* **[scaleX](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#scaleX)** : _Number_
 
-* **[width](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#width)** : _Number_ - Указывает ширину объекта в пикселях.
+      Указывает горизонтальное масштабирование объекта (в процентах).
 
-* **[x](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#x)** : _Number_ - Указывает координату X объекта, относительно координат родительского контейнера.
+* **[scaleY](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#scaleY)** : _Number_
 
-* **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_ - Указывает координату Y объекта, относительно координат родительского контейнера.
+      Указывает вертикальное масштабирование объекта (в процентах).
+
+* **[visible](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#visible)** : _Boolean_
+
+      Определяет видимость экранного объекта.
+
+* **[width](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#width)** : _Number_
+
+      Указывает ширину объекта в пикселях.
+
+* **[x](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#x)** : _Number_
+
+      Указывает координату X объекта, связанную с локальными координатами родительского контейнера.
+
+* **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_
+
+      Указывает координату Y объекта, связанную с локальными координатами родительского контейнера.
