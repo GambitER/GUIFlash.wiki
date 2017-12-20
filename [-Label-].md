@@ -15,7 +15,7 @@ _Компонент Label позволяет создать текстовое �
     from gambiter import g_guiFlash
     from gambiter.flash import COMPONENT_TYPE
 
-    g_guiFlash.createComponent('testText', COMPONENT_TYPE.LABEL, {'text': '<b>Label Text</b>', 'x': 100, 'y': 100, 'tooltip': 'Tooltip Text'})
+    g_guiFlash.createComponent('testText', COMPONENT_TYPE.LABEL, {'text': '<b>Label Text</b>', 'x': 250, 'y': 250, 'tooltip': 'Tooltip Text'})
 
 ***
 
