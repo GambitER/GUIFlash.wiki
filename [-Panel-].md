@@ -63,3 +63,15 @@ _Компонент Panel позволяет создать контейнер �
 * autoSize
 * alignX
 * alignY
+
+class COMPONENT_ALIGN(object):
+    LEFT = 'left'
+    RIGHT = 'right'
+    CENTER = 'center'
+    TOP = "top"
+    BOTTOM = 'bottom'
+
+class COMPONENT_EVENT(object):
+    LOADED = Event.Event()
+    UPDATED = Event.Event()
+    UNLOADED = Event.Event()
