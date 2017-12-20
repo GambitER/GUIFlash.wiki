@@ -19,7 +19,7 @@ _Компонент Panel позволяет создать контейнер �
 
     g_guiFlash.createComponent('testSprite.testImage', COMPONENT_TYPE.IMAGE, {'image': '../maps/icons/tooltip/resourceTooltip.png', 'width': 250, 'height': 130, 'alpha': 0.5, 'tooltip': 'Tooltip Image'})
 
-    g_guiFlash.createComponent('testSprite.testText', COMPONENT_TYPE.LABEL, {'text': '<b>Label Text</b>', 'x': 20, 'y': 100, 'tooltip': 'Tooltip Text'})
+    g_guiFlash.createComponent('testSprite.testText', COMPONENT_TYPE.LABEL, {'text': '<b>Label Text</b>', 'x': 20, 'y': 100, 'drag': True, 'border': True, 'tooltip': 'Tooltip Text'})
 
 ***
 
