@@ -2,7 +2,7 @@
 
 ***
 
-      COMPONENT_TYPE.LABEL = 'label'
+      COMPONENT_TYPE.LABEL = 'Label'
 
 _Компонент Label в разработке._
 
