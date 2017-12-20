@@ -38,14 +38,6 @@ _Компонент Panel позволяет создать контейнер �
 
       Указывает поворот объекта (в градусах). Значения от 0 до 180 задают поворот по часовой стрелке. Значения от 0 до -180 задают поворот против часовой стрелки. 
 
-* **[scaleX](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#scaleX)** : _Number_ = **1**
-
-      Указывает горизонтальное масштабирование объекта (в процентах). 1,0 соответствует масштабу 100%.
-
-* **[scaleY](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#scaleY)** : _Number_ = **1**
-
-      Указывает вертикальное масштабирование объекта (в процентах). 1,0 соответствует масштабу 100%.
-
 * **[visible](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#visible)** : _Boolean_ = **True**
 
       Определяет видимость экранного объекта.
