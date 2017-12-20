@@ -51,3 +51,11 @@ _Компонент Image позволяет импортировать для �
 * **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_ = **0**
 
       Указывает координату Y объекта, связанную с локальными координатами родительского контейнера.
+
+
+***
+
+* image
+* imageAlt
+* source
+* sourceAlt
