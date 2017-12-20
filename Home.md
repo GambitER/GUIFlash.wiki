@@ -20,6 +20,6 @@
 
 * **[width](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#width)** : _Number_ - Указывает ширину объекта в пикселях.
 
-* **[x](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#x)** : _Number_ - Указывает координату X объекта, относительно координат родительского контейнера.
+* **[x](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#x)** : _Number_ - Указывает координату X объекта, относительно родительского контейнера.
 
-* **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_ - Указывает координату Y объекта, относительно координат родительского контейнера.
+* **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_ - Указывает координату Y объекта, относительно родительского контейнера.
