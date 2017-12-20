@@ -6,13 +6,9 @@
 
 ***
 
-* **[alpha](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#alpha)** : _Number_
+* **[alpha](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#alpha)** : _Number_ - Указывает значение альфа-прозрачности объекта.
 
-    Указывает значение альфа-прозрачности объекта.
-
-* **[height](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#height)** : _Number_
-
-    Указывает высоту объекта в пикселях.
+* **[height](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#height)** : _Number_ - Указывает высоту объекта в пикселях.
 
 * **[rotation](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#rotation)** : _Number_
 
