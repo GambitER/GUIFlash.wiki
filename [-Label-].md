@@ -1,5 +1,9 @@
 ### Компонент Label
 
+***
+
+      COMPONENT_TYPE.LABEL = 'label'
+
 _Компонент Label в разработке._
 
 ***
