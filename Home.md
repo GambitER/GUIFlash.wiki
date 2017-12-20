@@ -10,7 +10,7 @@
 
 * **[height](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#height)** : _Number_ - Указывает высоту объекта в пикселях.
 
-* **[rotation](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#rotation)** : _Number_ - Указывает поворот объекта относительно его исходной ориентации (в градусах).
+* **[rotation](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#rotation)** : _Number_ - Указывает поворот объекта (в градусах).
 
 * **[scaleX](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#scaleX)** : _Number_ - Указывает горизонтальное масштабирование объекта (в процентах).
 
@@ -20,6 +20,6 @@
 
 * **[width](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#width)** : _Number_ - Указывает ширину объекта в пикселях.
 
-* **[x](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#x)** : _Number_ - Указывает координату X объекта, связанную с локальными координатами родительского контейнера.
+* **[x](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#x)** : _Number_ - Указывает координату X объекта, относительно координат родительского контейнера.
 
-* **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_ - Указывает координату Y объекта, связанную с локальными координатами родительского контейнера.
+* **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_ - Указывает координату Y объекта, относительно координат родительского контейнера.
