@@ -6,6 +6,6 @@
 
 `from gambiter.flash import COMPONENT_TYPE`
 
-`g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.LABEL, 'text': 'Hello, world!')`
+`g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.LABEL, {'text': 'Hello, world!'})`
 
 ***
