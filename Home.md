@@ -4,7 +4,7 @@
 
 ***
 
-* **[alpha](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#alpha)** : _Number_ (по умолчанию - **1**)
+* **[alpha](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#alpha)** : _Number_ [ **1** ]
 
       Указывает значение альфа-прозрачности объекта.
 
