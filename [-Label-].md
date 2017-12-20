@@ -49,3 +49,14 @@ _Компонент Label позволяет создать текстовое �
 * **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_ = **0**
 
       Указывает координату Y объекта, связанную с локальными координатами родительского контейнера.
+
+***
+
+* text
+* isHtml
+* textAlignX
+* textAlignY
+* multiline
+* selectable
+* condenseWhite
+* shadow
