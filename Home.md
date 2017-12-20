@@ -18,3 +18,4 @@ _Позволяет динамически создавать компонент
 
 > [**Hello, world!**](https://github.com/GambitER/GUIFlash/wiki/Hello,-world!)
 
+Подробнее в разделе [**Components**](https://github.com/GambitER/GUIFlash/wiki/.-Components).
