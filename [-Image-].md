@@ -17,7 +17,7 @@ _Компонент Image позволяет импортировать для �
 
     props = {'image': '../maps/icons/tooltip/resourceTooltip.png', 'x': 200, 'y': 200, 'width': 250, 'height': 130, 'drag': True, 'border': True, 'tooltip': 'Hello, world!'}
 
-    g_guiFlash.createComponent('imageAlias', COMPONENT_TYPE.IMAGE, props)
+    g_guiFlash.createComponent('testImage', COMPONENT_TYPE.IMAGE, props)
 
 ***
 
