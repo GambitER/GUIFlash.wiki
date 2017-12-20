@@ -1,11 +1,10 @@
-### Пример Python кода для отображения текста '_Hello, world!_':
+#### Пример Python кода для отображения текста '_Hello, world!_':
 
 ***
 
-`from gambiter import g_guiFlash`
+    from gambiter import g_guiFlash
+    from gambiter.flash import COMPONENT_TYPE
 
-`from gambiter.flash import COMPONENT_TYPE`
-
-`g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.LABEL, {'text': 'Hello, world!'})`
+    g_guiFlash.createComponent('labelAlias', COMPONENT_TYPE.LABEL, {'text': 'Hello, world!'})
 
 ***
