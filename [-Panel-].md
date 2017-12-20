@@ -15,7 +15,7 @@ _Компонент Panel позволяет создать контейнер �
     from gambiter import g_guiFlash
     from gambiter.flash import COMPONENT_TYPE, COMPONENT_ALIGN
 
-    g_guiFlash.createComponent('testSprite', COMPONENT_TYPE.PANEL, {'x': -400, 'y': 100, 'drag': True, 'border': True, 'alignX': COMPONENT_ALIGN.RIGHT, 'alignY': COMPONENT_ALIGN.TOP})
+    g_guiFlash.createComponent('testSprite', COMPONENT_TYPE.PANEL, {'x': -500, 'y': 25, 'drag': True, 'border': True, 'alignX': COMPONENT_ALIGN.RIGHT, 'alignY': COMPONENT_ALIGN.TOP})
 
     g_guiFlash.createComponent('testSprite.testImage', COMPONENT_TYPE.IMAGE, {'image': '../maps/icons/tooltip/resourceTooltip.png', 'width': 250, 'height': 130, 'alpha': 0.5, 'tooltip': 'Tooltip Image'})
 
