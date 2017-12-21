@@ -54,8 +54,9 @@ _Компонент Label позволяет создать текстовое �
 
 * text
 * isHtml
-* textAlignX
-* textAlignY
+* hAlign
+* vAlign
+* wordWrap
 * multiline
 * selectable
 * condenseWhite
