@@ -10,8 +10,6 @@ _Компонент Image позволяет импортировать для �
 
 #### Пример Python кода для создания компонента "Image":
 
-***
-
     from gambiter import g_guiFlash
     from gambiter.flash import COMPONENT_TYPE
 
@@ -23,39 +21,54 @@ _Компонент Image позволяет импортировать для �
 
 #### Свойства, доступные для управления компонентом:
 
-***
-##### **[alpha](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#alpha)** : _Number_ = **1**
-
-      Указывает значение альфа-прозрачности объекта. Допустимые значения находятся в диапазоне 0 (полностью прозрачный) — 1 (полностью непрозрачный).
-
-* **[height](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#height)** : _Number_ = **0**
-   
-      Указывает высоту объекта в пикселях.
-
-* **[rotation](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#rotation)** : _Number_ = **0**
-
-      Указывает поворот объекта (в градусах). Значения от 0 до 180 задают поворот по часовой стрелке. Значения от 0 до -180 задают поворот против часовой стрелки. 
-
-* **[visible](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#visible)** : _Boolean_ = **True**
-
-      Определяет видимость экранного объекта.
-
-* **[width](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#width)** : _Number_ = **0**
-
-      Указывает ширину объекта в пикселях.
-
-* **[x](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#x)** : _Number_ = **0**
-
-      Указывает координату X объекта, связанную с локальными координатами родительского контейнера.
-
-* **[y](https://help.adobe.com/ru_RU/FlashPlatform/reference/actionscript/3/flash/display/DisplayObject.html#y)** : _Number_ = **0**
-
-      Указывает координату Y объекта, связанную с локальными координатами родительского контейнера.
-
-
-***
-
 * image
 * imageAlt
-* source
-* sourceAlt
+* visible
+* x
+* y
+* width
+* height
+* alpha
+* rotation
+
+***
+
+##### `visible` : _Boolean_ = True
+
+    Определяет видимость экранного объекта.
+
+##### `x` : _Number_ = 0
+
+    Указывает координату X объекта, связанную с локальными координатами родительского контейнера.
+
+***
+
+##### `y` : _Number_ = 0
+
+    Указывает координату Y объекта, связанную с локальными координатами родительского контейнера.
+
+***
+
+##### `width` : _Number_ = 0
+
+    Указывает ширину объекта в пикселях.
+
+***
+
+##### `height` : _Number_ = 0
+   
+    Указывает высоту объекта в пикселях.
+
+***
+
+##### `alpha` : _Number_ = 1
+
+    Указывает значение альфа-прозрачности объекта. Допустимые значения находятся в диапазоне 0 (полностью прозрачный) — 1 (полностью непрозрачный).
+
+***
+
+##### `rotation` : _Number_ = 0
+
+    Указывает поворот объекта (в градусах). Значения от 0 до 180 задают поворот по часовой стрелке. Значения от 0 до -180 задают поворот против часовой стрелки. 
+
+***
