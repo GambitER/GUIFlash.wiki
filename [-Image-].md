@@ -10,22 +10,22 @@ _Компонент Image позволяет импортировать изоб
 
 #### Свойства, доступные для управления компонентом:
 
-* [image](https://github.com/GambitER/GUIFlash/wiki/_Props#image--string--)
-* [imageAlt](https://github.com/GambitER/GUIFlash/wiki/_Props#imagealt--string--)
-* [visible](https://github.com/GambitER/GUIFlash/wiki/_Props#visible--boolean--true)
-* [width](https://github.com/GambitER/GUIFlash/wiki/_Props#width--number--0)
-* [height](https://github.com/GambitER/GUIFlash/wiki/_Props#height--number--0)
-* [autoSize](https://github.com/GambitER/GUIFlash/wiki/_Props#autosize--boolean--true)
-* [x](https://github.com/GambitER/GUIFlash/wiki/_Props#x--number--0)
-* [y](https://github.com/GambitER/GUIFlash/wiki/_Props#y--number--0)
-* [alignX](https://github.com/GambitER/GUIFlash/wiki/_Props#alignx--string--left)
-* [alignY](https://github.com/GambitER/GUIFlash/wiki/_Props#aligny--string--top)
-* [index](https://github.com/GambitER/GUIFlash/wiki/_Props#index--number--0)
-* [alpha](https://github.com/GambitER/GUIFlash/wiki/_Props#alpha--number--1)
-* [rotation](https://github.com/GambitER/GUIFlash/wiki/_Props#rotation--number--0)
-* [tooltip](https://github.com/GambitER/GUIFlash/wiki/_Props#tooltip--string--)
-* [drag](https://github.com/GambitER/GUIFlash/wiki/_Props#drag--boolean--false)
-* [border](https://github.com/GambitER/GUIFlash/wiki/_Props#border--boolean--false)
+* [image](https://github.com/GambitER/GUIFlash/wiki/_Props#image--str--)
+* [imageAlt](https://github.com/GambitER/GUIFlash/wiki/_Props#imagealt--str--)
+* [visible](https://github.com/GambitER/GUIFlash/wiki/_Props#visible--bool--true)
+* [width](https://github.com/GambitER/GUIFlash/wiki/_Props#width--int--0)
+* [height](https://github.com/GambitER/GUIFlash/wiki/_Props#height--int--0)
+* [autoSize](https://github.com/GambitER/GUIFlash/wiki/_Props#autosize--bool--true)
+* [x](https://github.com/GambitER/GUIFlash/wiki/_Props#x--int--0)
+* [y](https://github.com/GambitER/GUIFlash/wiki/_Props#y--int--0)
+* [alignX](https://github.com/GambitER/GUIFlash/wiki/_Props#alignx--str--left)
+* [alignY](https://github.com/GambitER/GUIFlash/wiki/_Props#aligny--str--top)
+* [index](https://github.com/GambitER/GUIFlash/wiki/_Props#index--int--0)
+* [alpha](https://github.com/GambitER/GUIFlash/wiki/_Props#alpha--int--1)
+* [rotation](https://github.com/GambitER/GUIFlash/wiki/_Props#rotation--int--0)
+* [tooltip](https://github.com/GambitER/GUIFlash/wiki/_Props#tooltip--str--)
+* [drag](https://github.com/GambitER/GUIFlash/wiki/_Props#drag--bool--false)
+* [border](https://github.com/GambitER/GUIFlash/wiki/_Props#border--bool--false)
 
 ***
 
