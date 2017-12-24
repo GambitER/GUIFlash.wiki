@@ -10,22 +10,26 @@ _Компонент Label позволяет создать текстовое �
 
 #### Свойства, доступные для управления компонентом:
 
-
-
-* [visible](https://github.com/GambitER/GUIFlash/wiki/_Props#visible--boolean--true)
-* [width](https://github.com/GambitER/GUIFlash/wiki/_Props#width--number--0)
-* [height](https://github.com/GambitER/GUIFlash/wiki/_Props#height--number--0)
-* [autoSize](https://github.com/GambitER/GUIFlash/wiki/_Props#autosize--boolean--true)
-* [x](https://github.com/GambitER/GUIFlash/wiki/_Props#x--number--0)
-* [y](https://github.com/GambitER/GUIFlash/wiki/_Props#y--number--0)
-* [alignX](https://github.com/GambitER/GUIFlash/wiki/_Props#alignx--string--left)
-* [alignY](https://github.com/GambitER/GUIFlash/wiki/_Props#aligny--string--top)
-* [index](https://github.com/GambitER/GUIFlash/wiki/_Props#index--number--0)
-* [alpha](https://github.com/GambitER/GUIFlash/wiki/_Props#alpha--number--1)
-* [rotation](https://github.com/GambitER/GUIFlash/wiki/_Props#rotation--number--0)
-* [tooltip](https://github.com/GambitER/GUIFlash/wiki/_Props#tooltip--string--)
-* [drag](https://github.com/GambitER/GUIFlash/wiki/_Props#drag--boolean--false)
-* [border](https://github.com/GambitER/GUIFlash/wiki/_Props#border--boolean--false)
+* [text](https://github.com/GambitER/GUIFlash/wiki/_Props#text--str--)
+* [isHtml](https://github.com/GambitER/GUIFlash/wiki/_Props#ishtml--bool--true)
+* [wordWrap](https://github.com/GambitER/GUIFlash/wiki/_Props#wordwrap--bool--false)
+* [multiline](https://github.com/GambitER/GUIFlash/wiki/_Props#multiline--bool--false)
+* [selectable](https://github.com/GambitER/GUIFlash/wiki/_Props#selectable--bool--false)
+* [shadow](https://github.com/GambitER/GUIFlash/wiki/_Props#shadow--dict--distance-4-angle-45-color-0x000000-alpha-1-blurx-4-blury-4-strength-1-quality-1)
+* [visible](https://github.com/GambitER/GUIFlash/wiki/_Props#visible--bool--true)
+* [width](https://github.com/GambitER/GUIFlash/wiki/_Props#width--int--0)
+* [height](https://github.com/GambitER/GUIFlash/wiki/_Props#height--int--0)
+* [autoSize](https://github.com/GambitER/GUIFlash/wiki/_Props#autosize--bool--true)
+* [x](https://github.com/GambitER/GUIFlash/wiki/_Props#x--int--0)
+* [y](https://github.com/GambitER/GUIFlash/wiki/_Props#y--int--0)
+* [alignX](https://github.com/GambitER/GUIFlash/wiki/_Props#alignx--str--left)
+* [alignY](https://github.com/GambitER/GUIFlash/wiki/_Props#aligny--str--top)
+* [index](https://github.com/GambitER/GUIFlash/wiki/_Props#index--int--0)
+* [alpha](https://github.com/GambitER/GUIFlash/wiki/_Props#alpha--int--1)
+* [rotation](https://github.com/GambitER/GUIFlash/wiki/_Props#rotation--int--0)
+* [tooltip](https://github.com/GambitER/GUIFlash/wiki/_Props#tooltip--str--)
+* [drag](https://github.com/GambitER/GUIFlash/wiki/_Props#drag--bool--false)
+* [border](https://github.com/GambitER/GUIFlash/wiki/_Props#border--bool--false)
 
 ***
 
