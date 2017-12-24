@@ -127,7 +127,7 @@
 
 ***
 
-##### `shadow` : _Dictionary_ = {"distance": 4, "angle": 45, "color": 0x000000, "alpha": 1, "blurX": 4, "blurY": 4, "strength": 1, "quality": 1}
+##### `shadow` : _Dict_ = {"distance": 4, "angle": 45, "color": 0x000000, "alpha": 1, "blurX": 4, "blurY": 4, "strength": 1, "quality": 1}
 
     Добавляет эффект падающей тени к объекту.
 
