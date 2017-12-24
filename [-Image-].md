@@ -8,17 +8,6 @@ _Компонент Image позволяет импортировать изоб
 
 ***
 
-#### Пример Python кода для создания компонента "Image":
-
-    from gambiter import g_guiFlash
-    from gambiter.flash import COMPONENT_TYPE
-
-    props = {'image': '../maps/icons/tooltip/resourceTooltip.png', 'x': 200, 'y': 200, 'width': 250, 'height': 130, 'drag': True, 'border': True, 'tooltip': 'Hello, world!'}
-
-    g_guiFlash.createComponent('testImage', COMPONENT_TYPE.IMAGE, props)
-
-***
-
 #### Свойства, доступные для управления компонентом:
 
 * [image](https://github.com/GambitER/GUIFlash/wiki/_Props#image--string--)
@@ -39,3 +28,12 @@ _Компонент Image позволяет импортировать изоб
 * [border](https://github.com/GambitER/GUIFlash/wiki/_Props#border--boolean--false)
 
 ***
+
+#### Пример Python кода для создания компонента "Image":
+
+    from gambiter import g_guiFlash
+    from gambiter.flash import COMPONENT_TYPE
+
+    props = {'image': '../maps/icons/tooltip/resourceTooltip.png', 'x': 200, 'y': 200, 'width': 250, 'height': 130, 'drag': True, 'border': True, 'tooltip': 'Hello, world!'}
+
+    g_guiFlash.createComponent('testImage', COMPONENT_TYPE.IMAGE, props)
