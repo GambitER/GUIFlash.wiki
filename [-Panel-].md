@@ -8,9 +8,23 @@ _Компонент Panel позволяет создать контейнер �
 
 ***
 
-#### Пример Python кода для создания компонента "Panel":
+#### Свойства, доступные для управления компонентом:
+
+* [visible](https://github.com/GambitER/GUIFlash/wiki/_Props#visible--boolean--true)
+* [x](https://github.com/GambitER/GUIFlash/wiki/_Props#x--number--0)
+* [y](https://github.com/GambitER/GUIFlash/wiki/_Props#y--number--0)
+* [alignX](https://github.com/GambitER/GUIFlash/wiki/_Props#alignx--string--left)
+* [alignY](https://github.com/GambitER/GUIFlash/wiki/_Props#aligny--string--top)
+* [index](https://github.com/GambitER/GUIFlash/wiki/_Props#index--number--0)
+* [alpha](https://github.com/GambitER/GUIFlash/wiki/_Props#alpha--number--1)
+* [rotation](https://github.com/GambitER/GUIFlash/wiki/_Props#rotation--number--0)
+* [tooltip](https://github.com/GambitER/GUIFlash/wiki/_Props#tooltip--string--)
+* [drag](https://github.com/GambitER/GUIFlash/wiki/_Props#drag--boolean--false)
+* [border](https://github.com/GambitER/GUIFlash/wiki/_Props#border--boolean--false)
 
 ***
+
+#### Пример Python кода для создания компонента "Panel":
 
     from gambiter import g_guiFlash
     from gambiter.flash import COMPONENT_TYPE, COMPONENT_ALIGN
@@ -20,76 +34,5 @@ _Компонент Panel позволяет создать контейнер �
     g_guiFlash.createComponent('testPanel.testImage', COMPONENT_TYPE.IMAGE, {'image': '../maps/icons/tooltip/resourceTooltip.png', 'width': 250, 'height': 130, 'alpha': 0.5, 'tooltip': 'Tooltip Image'})
 
     g_guiFlash.createComponent('testPanel.testLabel', COMPONENT_TYPE.LABEL, {'text': '<b>Label Text</b>', 'x': 20, 'y': 100, 'drag': True, 'border': True, 'tooltip': 'Tooltip Text'})
-
-***
-
-#### Свойства, доступные для управления компонентом:
-
-***
-
-##### `visible` : _Boolean_ = True
-
-    Определяет видимость экранного объекта.
-
-***
-
-##### `x` : _Number_ = 0
-
-    Указывает координату X объекта, связанную с локальными координатами родительского контейнера. Находится в зависимости от значения выравнивания объекта alignX.
-
-***
-
-##### `y` : _Number_ = 0
-
-    Указывает координату Y объекта, связанную с локальными координатами родительского контейнера. Находится в зависимости от значения выравнивания объекта alignY.
-
-***
-
-##### `alignX` : _String_ = "left"
-
-    Устанавливает выравнивание положения объекта относительно рабочей области по горизонтали. Влияет на положение, заданное координатой X. Допустимые значения: "left", "center" и "right".
-
-***
-
-##### `alignY` : _String_ = "top"
-
-    Устанавливает выравнивание положения объекта относительно рабочей области по вертикали. Влияет на положение, заданное координатой Y. Допустимые значения: "top", "center" и "bottom".
-
-***
-
-##### `index` : _Number_ = 0
-
-    Устанавливает глубину положения объекта внутри родительского контейнера.
-
-***
-
-##### `alpha` : _Number_ = 1
-
-    Указывает значение альфа-прозрачности объекта. Допустимые значения находятся в диапазоне 0 (полностью прозрачный) — 1 (полностью непрозрачный).
-
-***
-
-##### `rotation` : _Number_ = 0
-
-    Указывает поворот объекта (в градусах). Значения от 0 до 180 задают поворот по часовой стрелке. Значения от 0 до -180 задают поворот против часовой стрелки. 
-
-***
-
-##### `tooltip` : _String_ = ""
-
-    Устанавливает текст всплывающей подсказки, отображаемой при наведении указателя мыши на объект. При значении "" (пустая строка) подсказка не отображается.
-
-***
-
-
-##### `drag` : _Boolean_ = False
-
-    Определяет возможность перетаскивания объекта с помощью мыши.
-
-***
-
-##### `border` : _Boolean_ = False
-
-    Определяет видимость полупрозрачной рамки вокруг объекта при наведении на него указателя мыли.
 
 ***
