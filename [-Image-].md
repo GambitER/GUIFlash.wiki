@@ -21,22 +21,22 @@ _Компонент Image позволяет импортировать изоб
 
 #### Свойства, доступные для управления компонентом:
 
-* image
-* imageAlt
-* visible
-* width
-* height
-* autoSize
-* x
-* y
-* alignX
-* alignY
-* index
-* alpha
-* rotation
-* tooltip
-* drag
-* border
+* [image](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#image--string--)
+* [imageAlt](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#imagealt--string--)
+* [visible](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#visible--boolean--true)
+* [width](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#width--number--0)
+* [height](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#height--number--0)
+* [autoSize](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#autosize--boolean--true)
+* [x](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#x--number--0)
+* [y](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#y--number--0)
+* [alignX](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#alignx--string--left)
+* [alignY](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#aligny--string--top)
+* [index](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#index--number--0)
+* [alpha](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#alpha--number--1)
+* [rotation](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#rotation--number--0)
+* [tooltip](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#tooltip--string--)
+* [drag](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#drag--boolean--false)
+* [border](https://github.com/GambitER/GUIFlash/wiki/%5B-Image-%5D#border--boolean--false)
 
 ***
 
