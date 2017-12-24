@@ -26,6 +26,8 @@ _Компонент Image позволяет импортировать изоб
 * [tooltip](https://github.com/GambitER/GUIFlash/wiki/_Props#tooltip--str--)
 * [drag](https://github.com/GambitER/GUIFlash/wiki/_Props#drag--bool--false)
 * [border](https://github.com/GambitER/GUIFlash/wiki/_Props#border--bool--false)
+* [fullStats](https://github.com/GambitER/GUIFlash/wiki/_Props#fullstats--bool--false)
+* [radialMenu](https://github.com/GambitER/GUIFlash/wiki/_Props#radialmenu--bool--false)
 
 ***
 
