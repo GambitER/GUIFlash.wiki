@@ -1,23 +1,3 @@
-### Свойства, доступные для управления компонентом:
-
-* visible
-* width
-* height
-* autoSize
-* x
-* y
-* alignX
-* alignY
-* index
-* alpha
-* rotation
-* tooltip
-* drag
-* border
-
-* image
-* imageAlt
-
 ***
 
 ##### `visible` : _Boolean_ = True
