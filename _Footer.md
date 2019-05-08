@@ -1,1 +1,1 @@
-© 2017, GambitER
+© 2017-2019, GambitER
