@@ -1,21 +1,41 @@
-##### World of Tanks - Mods
-## .. GUIFlash ..
-_Позволяет динамически создавать компоненты для отображения текстовой и графической информации в Flash интерфейсе игры World of Tanks. Создание и управление компонентами производится через Python скрипты (модификации клиента)._
+# `GUIFlash`
 
-Для использования необходимо добавить пакет **[gambiter.guiflash_0.x.x.wotmod](https://github.com/GambitER/GUIFlash/releases)** в папку для модификаций игры.
+> ##### Позволяет динамически создавать компоненты для отображения текстовой и графической информации в Flash интерфейсе игры World of Tanks. Создание и управление компонентами производится через Python скрипты (модификации клиента).
 
-    Папка для установки:
+***
 
-    ..\World_of_Tanks\mods\0.x.x\, где 0.x.x - версия клиента.
+#### `Важно!` Для использования необходимо:
 
-**`Внимание!`** Для подключения необходимо в Python скрипт своей модификации добавить код импорта класса GUIFlash:
+**`01.`** Добавить пакет **[gambiter.guiflash_0.x.x.wotmod](https://github.com/GambitER/GUIFlash/releases)** в папку для модификаций игры.
 
-    from gambiter import g_guiFlash
+```php
+Папка для установки: ..\World_of_Tanks\mods\0.x.x\, где 0.x.x - версия клиента.
+```
 
-После чего можно передавать команды на создание необходимых компонентов и динамического изменения их свойств (положение, размер и т. п.).
+**`02.`** В Python скрипт своей модификации добавить код импорта основного класса _g_guiFlash_:
 
-Например:
+```python
+from gambiter import g_guiFlash
+```
 
-> [**Hello, world!**](https://github.com/GambitER/GUIFlash/wiki/Hello,-world!)
+**`03.`** В Python скрипт своей модификации добавить код импорта списка доступных типов компонентов _COMPONENT_TYPE_ (необязательно):
 
-Подробнее в разделе [**Components**](https://github.com/GambitER/GUIFlash/wiki/.-Components).
+```python
+from gambiter.flash import COMPONENT_TYPE
+```
+
+**`04.`** В Python скрипт своей модификации добавить код импорта списка доступных вариантов выравнивания компонентов _COMPONENT_ALIGN_ (необязательно):
+
+```python
+from gambiter.flash import COMPONENT_ALIGN
+```
+
+**`05.`** После чего можно передавать команды на создание необходимых компонентов и динамического изменения их свойств (положение, размер и т. п.).
+
+> `Пример использования:` [**Hello, world!**](https://github.com/GambitER/GUIFlash/wiki/Hello,-world!)
+
+***
+
+#### Подробнее про доступные типы компоненты [Components](https://github.com/GambitER/GUIFlash/wiki/.-Components).
+
+#### Подробнее про доступные команды управления компонентами [Commands](https://github.com/GambitER/GUIFlash/wiki/.-Commands).
