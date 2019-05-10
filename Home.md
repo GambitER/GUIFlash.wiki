@@ -4,6 +4,8 @@
 
 ***
 
+&nbsp;
+
 #### `Важно!` Для использования необходимо:
 
 &nbsp;
@@ -36,7 +38,11 @@ from gambiter.flash import COMPONENT_ALIGN
 
 > `Пример использования:` [**Hello, world!**](https://github.com/GambitER/GUIFlash/wiki/Hello,-world!)
 
+&nbsp;
+
 ***
+
+&nbsp;
 
 #### Подробнее про доступные типы компоненты [Components](https://github.com/GambitER/GUIFlash/wiki/.-Components).
 
