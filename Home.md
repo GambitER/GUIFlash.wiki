@@ -34,7 +34,7 @@ from gambiter.flash import COMPONENT_TYPE
 
 &nbsp;
 
-**`04.`** _(необязательно)_ в Python скрипт своей модификации добавить код импорта списка доступных вариантов выравнивания компонентов _COMPONENT_ALIGN_:
+**`04.`** _(необязательно)_ при необходимости в Python скрипт своей модификации добавить код импорта списка доступных вариантов выравнивания компонентов _COMPONENT_ALIGN_:
 
 ```python
 from gambiter.flash import COMPONENT_ALIGN
