@@ -5,6 +5,7 @@
 ***
 
 #### `Важно!` Для использования необходимо:
+
 &nbsp;
 
 **`01.`** Добавить пакет **[gambiter.guiflash_0.x.x.wotmod](https://github.com/GambitER/GUIFlash/releases)** в папку для модификаций игры.
